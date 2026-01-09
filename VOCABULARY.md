@@ -18,7 +18,16 @@
 - **Definition**: разговор, беседа
 - **Example Sentence**: "Let's have a conversation in English." (Давайте поговорим на английском.)
 - **Synonyms**: talk, discussion, chat
-- **Notes**: Formal word for "talk" or "chat". Used for more serious or structured discussions. 
+- **Notes**: Formal word for "talk" or "chat". Used for more serious or structured discussions.
+
+#### Word 2: meeting
+- **Word**: meeting
+- **Pronunciation**: /ˈmiːtɪŋ/ (ми-тинг)
+- **Part of Speech**: noun (существительное)
+- **Definition**: встреча, совещание
+- **Example Sentence**: "I have a meeting at 3 PM." (У меня встреча в 3 часа дня.)
+- **Synonyms**: conference, gathering, appointment
+- **Notes**: Very important word for work! Used for business meetings, team meetings, etc.
 
 ---
 
@@ -31,7 +40,8 @@
 - (Add words here)
 
 ### Business & Work
-- (Add words here)
+- meeting (встреча, совещание)
+- conversation (разговор, беседа)
 
 ### Travel
 - (Add words here)
